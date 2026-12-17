@@ -1,20 +1,23 @@
 [
   {
+    "listing": "/index.html",
+    "items": [
+      "/analyses/Intro_R.html",
+      "/analyses/deer_analysis.html",
+      "/posts/post_1.html"
+    ]
+  },
+  {
     "listing": "/Analyses.html",
     "items": [
-      "/analyses/Analysis.html",
+      "/analyses/deer_analysis.html",
       "/analyses/Intro_R.html"
     ]
   },
   {
     "listing": "/Blog.html",
-    "items": []
-  },
-  {
-    "listing": "/index.html",
     "items": [
-      "/analyses/Intro_R.html",
-      "/analyses/Analysis.html"
+      "/posts/post_1.html"
     ]
   }
 ]

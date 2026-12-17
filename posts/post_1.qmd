@@ -1,7 +1,7 @@
 ---
-title: "blog_post_1"
+title: "How does it feel to work in a High-Containment Laboratory?"
 author: "Vera Flück"
-date: "2026/04/24"
+date: "2026/01/31"
 license:  "This file is licensed under CC BY 4.0"
 format:
   html:
@@ -11,3 +11,17 @@ categories:
   - text
   - lifestyle
 ---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# **How does it feel to work in a High-Containment Laboratory?**
+
+As a PhD student in Virology, I conduct a part of my experiments in a High Containment Facility. To the dread of my family, I’ve always dreamt of working in a High Containment Lab. The seriousness and importance almost feel like a movie, but the daily life is neither unreasonably risky nor as fast paced as you would see in a blockbuster.
+
+When we arrive, we go through multiple entrances, which are only accessible by card or key. We have assigned changing rooms and to enter the facility, we will leave all our belongings outside. Clothes, rings, phones, worries - all stay outside. Opening the thick metal door of the lock all nude feels surreal but has become unreasonably normal. On the other side are freshly washed green pants, a white shirt and slip-in shoes waiting for me. We exit the changing rooms to a long white hallway which is sometimes deserted and sometimes buzzing with life. This is the Biosafety Level 2 side of the High Containment we must enter through to get to the BSL3 labs. I then announce my existence on a white magnetic board, and I either read a list of materials that I have the duty to bring in, or a kind message from my colleagues. Through the next lock and my clothes come off again. The next outfit are comfy white trousers and a baby blue shirt with black shoes. We enter the supply area, where we gown ourselves in the Tyvek suit and respirator helmet. We all have our own helmet, a favorite respirator and preferred glove size, but the procedure stays the same. Geared up, we walk down a long greenish hallway, past portholes on doors leading to other labs. Arriving at my portholed door, I steal a glance at the wall clock and stare at the time to not forget it in the next 30 seconds to note it int the logbook. Another three lock doors and there I am. A quick moment to adjust to the constant airflow in my helmet, the fluorescent lighting, the smell of detergent and disinfectants and on I go with the fixed procedure of every visit. Turning on the laptop, the hoods.
+
+With a mark of the elastic band of the hood on my forehead, I briefly sit in the cafeteria and enjoy the first sip of the machine Capuchino. Multiple people stream in and out, some have a quick chat and others just nod. A quick glance on the wall clock lets us rise from the chairs and we leave towards the changing rooms. We pick a shower lock, whatever the preference might be, and scrub our whole bodies to be allowed to leave again.
+
+Leaving the high containment building, the weather has changed drastically from rain to sun - we did not notice. The sun warms our wet hair while we walk to the car, it smells like rain and the sheep bleat happily on the other side of the building now.\

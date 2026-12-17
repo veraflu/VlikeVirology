@@ -30,9 +30,10 @@ Here I am importing a data set I downloaded from [GISAID](https://gisaid.org/). 
 
 ```{r, message=FALSE, warning=FALSE}
 getwd()
-deer_sars2 <- read_delim("../datasets/All_deer_seq_291.tsv", 
+deer_sars2 <- read_delim("datasets/All_deer_seq_291.tsv", 
                                            delim = "\t", escape_double = FALSE, 
                                            trim_ws = TRUE)
+
 
 
 deer_sars2 <- separate_wider_delim(deer_sars2, cols = Location, delim = "/ ", names = c("region", "country", "state","county"), too_few = "debug")

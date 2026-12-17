@@ -36,7 +36,7 @@ listing:
       - "date desc"
       - "title asc"
   - id: landing-blog
-    contents: blogs
+    contents: posts
     type: grid
     max-items: 3
     sort: 

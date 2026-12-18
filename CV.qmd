@@ -27,13 +27,13 @@ about:
       url: https://orcid.org/0000-0003-2807-5891
 ---
 
-```{r echo=FALSE, fig.width=10}
+```{r echo=FALSE, fig.width=10, warning=FALSE, message = FALSE}
 # install.packages("ggstream")
 library(ggstream)
 # install.packages("ggplot2")
 library(ggplot2)
 library(readr)
-Streamplot <- read_csv("C:/Users/vf22a541/OneDrive - Universitaet Bern/PhD_VF/Dokumente/website/Streamplot.csv")
+Streamplot <- read_csv("C:/Users/vf22a541/OneDrive - Universitaet Bern/PhD_VF/Dokumente/website/Streamplot.csv", show_col_types = FALSE)
 
 cols <- c("#593e5e","#7b49a0","#7a80c7","#8ab1ce","#ccd5dc","#e0cfcb","#d69983","#c1636f","#8e4070")
 

@@ -30,14 +30,14 @@ format:
 listing:
   - id: landing-analyses
     contents: analyses
-    type: grid
+    type: default
     max-items: 3
     sort: 
       - "date desc"
       - "title asc"
   - id: landing-blog
     contents: posts
-    type: grid
+    type: default
     max-items: 3
     sort: 
       - "date desc"

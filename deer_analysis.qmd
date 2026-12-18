@@ -3,6 +3,8 @@ title: "Initial Exploratory Analysis of deer-derived SARS-CoV-2 Sequences"
 
 author: "Vera Flück"
 date: "2024/04/24"
+execute:
+  freeze: true  # never re-render during project render
 format:
   html:
     code-fold: true

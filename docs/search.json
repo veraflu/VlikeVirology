@@ -32,7 +32,7 @@
     "href": "CV.html",
     "title": "Vera Flück",
     "section": "",
-    "text": "# install.packages(\"ggstream\")\nlibrary(ggstream)\n\nWarning: package 'ggstream' was built under R version 4.4.3\n\n# install.packages(\"ggplot2\")\nlibrary(ggplot2)\nlibrary(readr)\nStreamplot &lt;- read_csv(\"C:/Users/vf22a541/OneDrive - Universitaet Bern/PhD_VF/Dokumente/website/Streamplot.csv\")\n\nRows: 26 Columns: 3\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \",\"\nchr (1): Name\ndbl (2): Date, Value\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\ncols &lt;- c(\"#593e5e\",\"#7b49a0\",\"#7a80c7\",\"#8ab1ce\",\"#ccd5dc\",\"#e0cfcb\",\"#d69983\",\"#c1636f\",\"#8e4070\")\n\nggplot(Streamplot, aes(x = Date, y = Value, fill = Name)) +\n  geom_stream(extra_span = 1.1, lwd = 0.25, bw = 0.7,color = \"white\") +\n  theme_classic()+\n  scale_fill_manual(values = cols)+\n  theme(legend.position = \"top\",\n        axis.line = element_blank(),\n        axis.title = element_blank(),\n        axis.text.y = element_blank(),\n        axis.ticks.y = element_blank(),\n        axis.text.x = element_text(size = 15))+\n  guides(fill = guide_legend(title = \"\"))"
+    "text": "Warning: package 'ggstream' was built under R version 4.4.3\n\n\nRows: 26 Columns: 3\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \",\"\nchr (1): Name\ndbl (2): Date, Value\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message."
   },
   {
     "objectID": "CV.html#my-academic-journey",

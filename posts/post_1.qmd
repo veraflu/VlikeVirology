@@ -1,6 +1,7 @@
 ---
 title: "How does it feel to work in a High-Containment Laboratory?"
-image: images/BSL3_bench.png
+image: "images/BSL3_bench.png"
+  
 author: "Vera Flück"
 date: "2026/01/31"
 license:  "This file is licensed under CC BY 4.0"

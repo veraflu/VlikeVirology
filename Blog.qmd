@@ -1,5 +1,8 @@
 ---
 title: "Blog"
+about:
+  template: jolla
+  image-width: 70%
 
 listing: 
   contents: posts

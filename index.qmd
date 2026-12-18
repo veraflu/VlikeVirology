@@ -30,7 +30,7 @@ format:
 listing:
   - id: landing-analyses
     contents: analyses
-    type: default
+    type: grid
     max-items: 3
     sort: 
       - "date desc"

@@ -3,6 +3,8 @@ title: "Bioinformatics Tutorial Part 1"
 author: "Vera Flück"
 date: "2024/04/24"
 license:  "This file is licensed under CC BY 4.0"
+execute:
+  freeze: true  # never re-render during project render
 format:
   html:
     code-fold: true

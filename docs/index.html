@@ -82,9 +82,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-date','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -268,63 +268,53 @@ window.Quarto = {
 <section id="analyses" class="level2 g-col-6">
 <h2 data-anchor-id="analyses">Analyses</h2>
 <p>Click <a href="Analyses">here</a> to find all my analyses!</p>
-<div id="listing-landing-analyses" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="code,R,Tutorial" data-listing-date-sort="1713909600000" data-listing-file-modified-sort="1746730288000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="579">
-<div class="thumbnail">
-<p><a href="./analyses/Intro_R.html" class="no-external"></a></p><a href="./analyses/Intro_R.html" class="no-external">
-<p class="card-img-top"><img src="analyses\Intro_R_files\figure-html\unnamed-chunk-15-1.png"  class="thumbnail-image card-img"/></p>
-</a><p><a href="./analyses/Intro_R.html" class="no-external"></a></p>
+<div id="listing-landing-analyses" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="code,R,Tutorial" data-listing-date-sort="1713909600000" data-listing-file-modified-sort="1797582807734" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="579">
+<a href="./analyses/Intro_R.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top"><img src="analyses\Intro_R_files\figure-html\unnamed-chunk-15-1.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Bioinformatics Tutorial Part 1
+</h5>
+<div class="card-text listing-description">
+With this series of scripts you can work at your own pace to try out some of the code that is needed to import, plot and analyze data in R.
 </div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./analyses/Intro_R.html" class="no-external">Bioinformatics Tutorial Part 1</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./analyses/Intro_R.html" class="no-external"></a>
-</div>
-<div class="listing-description">
-<a href="./analyses/Intro_R.html" class="no-external">With this series of scripts you can work at your own pace to try out some of the code that is needed to import, plot and analyze data in R.</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./analyses/Intro_R.html" class="no-external">
-<div class="listing-date">
-Apr 24, 2024
-</div>
+<div class="card-attribution card-text-small justify">
 <div class="listing-author">
 Vera Flück
 </div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="news,code,analysis" data-listing-date-sort="1713909600000" data-listing-file-modified-sort="1746730396000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="27" data-listing-word-count-sort="5203">
-<div class="thumbnail">
-<p><a href="./analyses/deer_analysis.html" class="no-external"></a></p><a href="./analyses/deer_analysis.html" class="no-external">
-<p class="card-img-top"><img src="analyses\deer_analysis_files\figure-html\unnamed-chunk-3-1.png"  class="thumbnail-image card-img"/></p>
-</a><p><a href="./analyses/deer_analysis.html" class="no-external"></a></p>
-</div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./analyses/deer_analysis.html" class="no-external">Initial Exploratory Analysis of deer-derived SARS-CoV-2 Sequences</a>
-</h3>
-<div class="listing-subtitle">
-<a href="./analyses/deer_analysis.html" class="no-external"></a>
-</div>
-<div class="listing-description">
-<a href="./analyses/deer_analysis.html" class="no-external">Here I am importing a data set I downloaded from GISAID. It contains all currently available deer-derived SARS-CoV-2 Sequences which have a complete and high coverage…</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./analyses/deer_analysis.html" class="no-external">
 <div class="listing-date">
 Apr 24, 2024
 </div>
-<div class="listing-author">
-Vera Flück
+</div>
+</div>
 </div>
 </a>
 </div>
+<div class="g-col-1" data-index="1" data-categories="news,code,analysis" data-listing-date-sort="1713909600000" data-listing-file-modified-sort="1746730396000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="27" data-listing-word-count-sort="5203">
+<a href="./analyses/deer_analysis.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top"><img src="analyses\deer_analysis_files\figure-html\unnamed-chunk-3-1.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Initial Exploratory Analysis of deer-derived SARS-CoV-2 Sequences
+</h5>
+<div class="card-text listing-description">
+Here I am importing a data set I downloaded from GISAID. It contains all currently available deer-derived SARS-CoV-2 Sequences which have a complete and high coverage…
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Vera Flück
+</div>
+<div class="listing-date">
+Apr 24, 2024
+</div>
+</div>
+</div>
+</div>
+</a>
 </div>
 </div>
 <div class="listing-no-matching d-none">
@@ -337,11 +327,11 @@ No matching items
 <p>Click <a href="Blog">here</a> to find all my blog posts!</p>
 <div id="listing-landing-blog" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="blog,text,lifestyle" data-listing-date-sort="1769814000000" data-listing-file-modified-sort="1797582017204" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1472">
+<div class="g-col-1" data-index="0" data-categories="blog,text,lifestyle" data-listing-date-sort="1769814000000" data-listing-file-modified-sort="1797583311483" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="968">
 <a href="./posts/post_1.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img src="./posts/images/BSL3_bench.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img src="./posts/images/BSL3_bench.png" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
